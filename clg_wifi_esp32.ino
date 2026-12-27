@@ -25,8 +25,8 @@ const char* DELETE_AUTH_URL  = "http://172.16.0.200:2280/cportal/ip/del_old_sess
 const char* FINAL_DELETE_URL = "http://172.16.0.200:2280/submit/del_old_user_session.php";
 const char* LOGIN_URL        = "http://172.16.0.200:2280/submit/user_login.php";
 
-const char* PORTAL_USERNAME  = "USER ID";
-const char* PORTAL_PASSWORD  = "POSSWORD";
+const char* PORTAL_USERNAME  = "PORTAL ID";
+const char* PORTAL_PASSWORD  = "PORTAL POSSWORD";
 
 // Your own hotspot
 const char* AP_SSID     = "My-ESP-Hotspot";
